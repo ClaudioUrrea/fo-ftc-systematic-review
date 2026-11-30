@@ -1,0 +1,9 @@
+TeX Gyre Pagella TTF
+
+TeXGyrePagellaTTF-Regular.ttf, TeXGyrePagellaTTF-Bold.ttf, TeXGyrePagellaTTF-Italic.ttf and TeXGyrePagellaTTF-BoldItalic.ttf
+are a modified version of TeX Gyre Pagella 2.501 (copyright 2006-2018 B. Jackowski, J. M. Nowacki et al., on behalf of
+the TeX Users Groups), distributed under the GUST Font License (GUST-FONT-LICENSE.txt in this folder).
+
+Modification: the OpenType (CFF) outlines were converted to TrueType outlines (cubic to quadratic curves, maximum error
+1 font unit) and the family was renamed "TeX Gyre Pagella TTF", as the license requests for derived works. The figures
+embed this font as TrueType; code/05_tables_figures.py loads it from this folder.

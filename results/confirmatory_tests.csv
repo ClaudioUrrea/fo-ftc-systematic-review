@@ -1,0 +1,5 @@
+analysis,hypothesis,k,n,proportion,wilson_lo,wilson_hi,p_raw,p_holm,decision_alpha_0.05
+with OWN (main),H1,6,86,0.0698,0.0324,0.1440,6.55555e-18,1.31111e-17,reject H0
+with OWN (main),H2,19,299,0.0635,0.0411,0.0971,2.61555e-11,2.61555e-11,reject H0
+without OWN (S3),H1,6,86,0.0698,0.0324,0.1440,6.55555e-18,1.31111e-17,reject H0
+without OWN (S3),H2,19,299,0.0635,0.0411,0.0971,2.61555e-11,2.61555e-11,reject H0

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Data and code for: Does Fractional Order Improve Fault Tolerance? A Systematic Review of Fractional-Order Fault-Tolerant Control and Its Evidence Against Integer-Order Counterparts"
+type: dataset
+authors:
+  - family-names: Urrea
+    given-names: Claudio
+    orcid: "https://orcid.org/0000-0001-7197-8928"
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Santiago of Chile, Las Sophoras 165, Estación Central, Santiago 9170020, Chile"
+version: 1.0.0
+doi: "10.6084/m9.figshare.35152912"
+repository-code: "https://github.com/ClaudioUrrea/fo-ftc-systematic-review"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35152912"
+    description: "Archived version of this repository (Figshare)"
+  - type: doi
+    value: "10.17605/OSF.IO/RBF6H"
+    description: "Registered review protocol v1.0 (OSF Registries)"
+keywords:
+  - fractional-order control
+  - fault-tolerant control
+  - systematic review
+  - PRISMA
+  - reproducibility

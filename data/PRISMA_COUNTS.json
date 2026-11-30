@@ -1,0 +1,278 @@
+{
+ "search": {
+  "date": "2026-11-25",
+  "registration_doi": "10.17605/OSF.IO/RBF6H",
+  "Scopus": {
+   "records_no_filters": 480,
+   "records_without_language_filter": 447,
+   "records_filters": 435,
+   "recall_A": "18/18",
+   "recall_B": "72/73"
+  },
+  "WoS_CC": {
+   "records_no_filters": 411,
+   "records_without_language_filter": 409,
+   "records_filters": 407,
+   "recall_A": "18/18",
+   "recall_B": "59/59"
+  },
+  "merges_by_rule": {
+   "DOI": 348,
+   "TITLE+YEAR+AUTHOR": 25
+  },
+  "unique_database_records": 469,
+  "database_overlap": {
+   "both": 373,
+   "scopus_only": 62,
+   "wos_only": 34
+  },
+  "snowball": {
+   "distinct_records": 247,
+   "in_scope_by_rules": 222,
+   "retrieved_by_strings": 84,
+   "read": 138,
+   "added_to_layer_M": 4
+  }
+ },
+ "identification": {
+  "records_identified_from_databases": {
+   "Scopus": 435,
+   "WoS_CC": 407,
+   "total": 842
+  },
+  "excluded_by_language_filter_not_exported": {
+   "Scopus": 12,
+   "WoS_CC": 2
+  },
+  "duplicate_records_removed": 373,
+  "records_identified_from_other_methods_snowball": {
+   "distinct_records": 247,
+   "added_to_screening": 4
+  }
+ },
+ "screening_layer_M": {
+  "records_screened": 473,
+  "by_source": {
+   "DATABASE": 469,
+   "SNOWBALL": 4
+  },
+  "records_excluded_by_automation_tools": {
+   "EX-FO": 6,
+   "EX-REVIEW": 1
+  },
+  "records_excluded_manually_by_reason": {
+   "EX-DUP": 5,
+   "EX-FAULT": 76,
+   "EX-FDI": 47,
+   "EX-FO": 6,
+   "EX-REVIEW": 6
+  },
+  "records_excluded_total": 147,
+  "decisions_layer_M": {
+   "EX-DUP": 5,
+   "EX-FAULT": 76,
+   "EX-FDI": 47,
+   "EX-FO": 12,
+   "EX-REVIEW": 7,
+   "INCLUDE": 275,
+   "INCLUDE-COMP": 1,
+   "UNCERTAIN": 50
+  },
+  "decisions_layer_M_by_source": {
+   "DATABASE": {
+    "EX-DUP": 5,
+    "EX-FAULT": 74,
+    "EX-FDI": 47,
+    "EX-FO": 12,
+    "EX-REVIEW": 7,
+    "INCLUDE": 274,
+    "INCLUDE-COMP": 1,
+    "UNCERTAIN": 49
+   },
+   "SNOWBALL": {
+    "EX-FAULT": 2,
+    "INCLUDE": 1,
+    "UNCERTAIN": 1
+   }
+  },
+  "broad_fault_flag_among_EX_FAULT": 2
+ },
+ "full_text_eligibility_UNCERTAIN": {
+  "reports_sought_for_retrieval": 50,
+  "reports_not_retrieved": 1,
+  "reports_assessed_for_eligibility": 49,
+  "reports_excluded_by_reason": {
+   "EX-FAULT": 12,
+   "EX-FDI": 1,
+   "EX-FO": 12
+  },
+  "broad_fault_flag_among_EX_FAULT": 2,
+  "eligible_at_full_text": {
+   "INCLUDE": 24
+  },
+  "reason_not_retrieved": "not available through institutional or open-access routes"
+ },
+ "eligible_layer_M_final": {
+  "total": 300,
+  "by_decision": {
+   "INCLUDE": 299,
+   "INCLUDE-COMP": 1
+  },
+  "by_source": {
+   "DATABASE": 298,
+   "SNOWBALL": 2
+  },
+  "eligible_for_H2_denominator_INCLUDE_only": 299,
+  "final_decisions_all_records": {
+   "EX-DUP": 5,
+   "EX-FAULT": 88,
+   "EX-FDI": 48,
+   "EX-FO": 24,
+   "EX-REVIEW": 7,
+   "INCLUDE": 299,
+   "INCLUDE-COMP": 1,
+   "NOT_RETRIEVED": 1
+  }
+ },
+ "layer_P_composition": {
+  "census_a_comparison": 49,
+  "census_b_robot": 27,
+  "census_c_hardware": 50,
+  "union_a_b_c": 101,
+  "frame_d": 199,
+  "n_d": 99,
+  "sample_d": 99,
+  "allocation_d": {
+   "SYS-AIR": 22,
+   "SYS-SPC": 3,
+   "SYS-VEH": 3,
+   "SYS-DRV": 4,
+   "SYS-ENE": 7,
+   "SYS-GEN": 52,
+   "SYS-OTH": 8
+  },
+  "seed_d": 20261126,
+  "total_to_read_at_full_text": 200,
+  "resolved_UNCERTAIN_in_layer_P": 17,
+  "snowball_records_in_layer_P": 2
+ },
+ "full_text_layer_P": {
+  "reports_sought_for_retrieval": 200,
+  "reports_sought_by_census": {
+   "a": 36,
+   "a;b": 5,
+   "a;b;c": 3,
+   "a;c": 5,
+   "b": 10,
+   "b;c": 9,
+   "c": 33,
+   "d": 99
+  },
+  "reports_not_retrieved": 8,
+  "reports_not_retrieved_by_census": {
+   "a": 2,
+   "a;b": 1,
+   "b": 1,
+   "c": 1,
+   "d": 3
+  },
+  "reports_not_retrieved_by_stratum": {
+   "SYS-AIR": 1,
+   "SYS-GEN": 1,
+   "SYS-VEH": 1,
+   "census": 5
+  },
+  "reports_assessed_for_eligibility": 192,
+  "reports_excluded_by_reason": {
+   "EX-FAULT": 1,
+   "EX-FDI": 1,
+   "EX-FO": 1
+  },
+  "studies_included_layer_P": 189,
+  "studies_included_layer_P_by_decision": {
+   "INCLUDE": 188,
+   "INCLUDE-COMP": 1
+  },
+  "studies_included_layer_P_by_census": {
+   "a": 34,
+   "a;b": 4,
+   "a;b;c": 3,
+   "a;c": 5,
+   "b": 9,
+   "b;c": 9,
+   "c": 30,
+   "d": 95
+  },
+  "reason_not_retrieved": "not available through institutional or open-access routes"
+ },
+ "design": {
+  "strata": {
+   "SYS-GEN": {
+    "drawn": 52,
+    "retrieved": 51,
+    "weight": 2.058824
+   },
+   "census": {
+    "drawn": 101,
+    "retrieved": 96,
+    "weight": 1.0
+   },
+   "SYS-OTH": {
+    "drawn": 8,
+    "retrieved": 8,
+    "weight": 2.0
+   },
+   "SYS-DRV": {
+    "drawn": 4,
+    "retrieved": 4,
+    "weight": 2.25
+   },
+   "SYS-AIR": {
+    "drawn": 22,
+    "retrieved": 21,
+    "weight": 2.142857
+   },
+   "SYS-SPC": {
+    "drawn": 3,
+    "retrieved": 3,
+    "weight": 1.666667
+   },
+   "SYS-ENE": {
+    "drawn": 7,
+    "retrieved": 7,
+    "weight": 2.0
+   },
+   "SYS-VEH": {
+    "drawn": 3,
+    "retrieved": 2,
+    "weight": 2.5
+   }
+  },
+  "clusters_layer_P": 174,
+  "author_groups_layer_P": 137
+ },
+ "studies_included_in_review": {
+  "total": 297,
+  "by_decision": {
+   "INCLUDE": 296,
+   "INCLUDE-COMP": 1
+  },
+  "with_layer_P_full_text": 189,
+  "layer_M_only": 108,
+  "of_which_layer_P_not_retrieved": 8
+ },
+ "single_update": {
+  "date": "2026-11-29",
+  "records_identified": {
+   "Scopus": 8,
+   "WoS_CC": 2,
+   "total": 10
+  },
+  "already_in_main_corpus": 8,
+  "new_records_screened_layer_M": 2,
+  "eligible_layer_M": 2,
+  "in_census_a_to_c": 1,
+  "full_texts_sought_and_retrieved": 1,
+  "studies_included_layer_P": 1
+ }
+}

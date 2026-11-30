@@ -1,0 +1,9 @@
+system,fault_class,magnitude_median_IQR_n,onset_fraction_median_n (limited reliability),profile,minimum_metrics,studies_used,status
+SYS-ROB,F2,not derivable (n < 3),0.25 (n = 15),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,25,derived
+SYS-AIR,F1,0.70 (0.60-0.80; n = 27),0.20 (n = 27),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,37,derived
+SYS-SPC,F1,0.65 (0.50-0.72; n = 6),0.22 (n = 6),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,6,derived
+SYS-VEH,F1,0.60 (0.48-0.70; n = 4),not derivable (n < 3),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,9,derived
+SYS-DRV,F2,not derivable (n < 3),0.09 (n = 6),INTERMITTENT,FO-7 + RMSE/IAE + effort + recovery time,15,derived
+SYS-ENE,F6,not derivable (n < 3),0.21 (n = 8),INTERMITTENT,FO-7 + RMSE/IAE + effort + recovery time,17,derived
+SYS-GEN,F1,0.61 (0.43-0.80; n = 20),0.00 (n = 18),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,42,derived
+SYS-OTH,F1,0.50 (0.27-0.75; n = 10),0.25 (n = 9),ABRUPT,FO-7 + RMSE/IAE + effort + recovery time,22,derived

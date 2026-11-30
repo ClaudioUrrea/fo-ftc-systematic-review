@@ -1,0 +1,72 @@
+field,layer,codes
+accommodation,M,ACTIVE / PASSIVE / REALLOC / LEARN / ACC-ND
+broad_fault,M,0/1
+decision,M,EX-TYPE > EX-LANG > EX-DUP > EX-REVIEW > EX-FO > EX-FAULT > EX-FDI > UNCERTAIN > INCLUDE-COMP > INCLUDE / EX-TYPE / EX-LANG / EX-DUP / EX-REVIEW / EX-FO / UNCERTAIN / INCLUDE / INCLUDE-COMP / EX-FAULT / EX-FDI
+evidence_bin,M,SIM / BENCH / PHYS
+fault_class,M,F1 / F2 / F3 / F4 / F5 / F6 / F7 / F8 / F0 / FC
+fdi_cue,M,0/1
+fo_location,M,PLANT / LAW / SURF / OBS / FILT / ADAPT / COMP / ND
+fo_summary,M,PLANT_ONLY / CTRL_ONLY / BOTH / COMP / ND
+fo_vs_fo,M,0/1
+gen_method,M,0/1
+hw_hint,M,0/1
+io_condition,M,FAULT_SAME / NOFAULT_ONLY / ND
+io_cue,M,0/1
+io_mention,M,IO_PAIR_CLAIM / IO_OTHER / ND / NONE
+mas,M,0/1
+robot_cue,M,0/1
+robot_subtype,M,ROB-SER / ROB-PAR / ROB-MOB / ROB-LEG / ROB-EXO / ROB-TEL / ROB-SOFT / ROB-MULTI / ROB-OTH
+system,M,SYS-ROB / SYS-AIR / SYS-SPC / SYS-VEH / SYS-DRV / SYS-ENE / SYS-GEN / SYS-OTH
+system_all,M,SYS-* codes separated by ;
+census,P,a / b / c / d / UPDATE / UNC
+comp_condition,P,FAULT_SAME / FAULT_DIFFERENT / NOFAULT_ONLY
+comp_type,P,NONE / IO_OTHER / PAIR_FAIR / PAIR_PARTIAL / PAIR_UNFAIR / FO_BASE / FO_VS_FO
+comp_types_all,P,comparison types separated by ;
+cost_reported,P,0/1
+design_stratum,P,census / csub / bsub / SYS-* / UPDATE
+direction,P,FO_BETTER / EQUAL / FO_WORSE / MIXED / NR
+evidence_level,P,E0 / E1 / E2 / E3 / E4
+fair_i,P,0/1
+fair_ii,P,0/1
+fair_iii,P,0/1
+fair_iv,P,0/1
+fault_magnitude,P,class:value pairs or NR
+fault_onset_fraction,P,0-1 or NR
+fault_profile,P,ABRUPT / INCIPIENT / INTERMITTENT / NR
+fi_1,P,0/1
+fi_10,P,0/1
+fi_11,P,0/1/NA (NA when the accommodation is only PASSIVE)
+fi_12,P,0/1
+fi_13,P,0/1/NA (NA when the accommodation is only PASSIVE)
+fi_2,P,0/1
+fi_3,P,0/1
+fi_4,P,0/1
+fi_5,P,0/1
+fi_6,P,0/1
+fi_7,P,0/1
+fi_8,P,0/1
+fi_9,P,0/1
+fo_1,P,0/1
+fo_2,P,0/1
+fo_3,P,0/1
+fo_4,P,0/1
+fo_5,P,0/1
+fo_6,P,0/1
+fo_7,P,0/1
+fo_8,P,0/1
+ft_claim,P,FT_NONE / FT_FO / FT_IO
+ft_decision,P,INCLUDE / INCLUDE-COMP / EX-* codes of D-ORDER
+ft_status,P,RETRIEVED / NOT_RETRIEVED
+hw_fault_classes,P,F0-F8 or NONE
+magnitude,P,percent
+memory_handling,P,FULL / SHORT / RESET / NR
+metrics,P,IAE / ISE / ITAE / RMSE / OVERSHOOT / EFFORT / RECOVERY / OTHER
+normal_form,P,FULL / PARTIAL / NONE
+op_approx,P,OUSTALOUP / GL_MEMORY / CFE / OTHER / NONE_ANALOG / NR
+op_definition,P,CAPUTO / RL / GL / CONFORMABLE / OTHER / NR
+op_local,P,0/1
+orders,P,values or NR
+primary_metric,P,RMSE / IAE / ITAE / ISE / RECOVERY / PEAK / NR
+sampling,P,value or NR
+stability_tool,P,FO_LYAPUNOV_ML / FREQ_MATIGNON / LMI / INDIRECT_LYAPUNOV / OTHER / NONE
+tuning,P,ANALYTIC / RULE / OPTIMIZATION / MANUAL / NR

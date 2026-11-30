@@ -1,0 +1,76 @@
+ref_Ladaci2023,etiqueta,titulo,doi,scopus_cadena_ampliada,wos_cadena_ampliada
+21,Zhou 2022,Fractional-Order Sliding-Mode Fault-Tolerant Control of Unmanned Airship Against Actuator Faults,10.1016/j.ifacol.2022.07.196,recuperado,recuperado
+27,Liu 2022,Fault Tolerant Control of Uncertain Fractional-Order Nonlinear Systems Based on Sliding Mode Disturbance Observer,10.23919/CCC55666.2022.9902873,recuperado,recuperado
+28,Pan 2022,Fault-Tolerant Control of Multi-Joint Robot Based on Fractional-Order Sliding Mode,10.3390/app122311908,recuperado,recuperado
+34,Pettinari 2014,Fault tolerant control allocation for fractional-order systems,10.1109/ECC.2014.6862285,recuperado,recuperado
+40,Yu 2021a,Nussbaum-based finite-time fractional-order backstepping fault-tolerant flight control of fixed-wing UAV,10.1016/j.ymssp.2020.107406,recuperado,recuperado
+42,Yu 2021b,Fractional-Order Adaptive Fault-Tolerant Synchronization Tracking Control of Networked Fixed-Wing UAVs,10.1109/TNNLS.2021.3059933,recuperado,recuperado
+43,Zhang 2021a,Fault-tolerant control against actuator failures for uncertain singular fractional order systems,10.3934/naco.2020011,recuperado,recuperado
+44,Jmal 2018,Fault Tolerant Control for Linear Fractional-Order Systems with Sensor Faults,10.1109/SSD.2018.8570681,recuperado,recuperado
+45,Song 2013,Fault Tolerant Control for Interval Fractional-Order Systems with Sensor Failures,10.1155/2013/836743,recuperado,recuperado
+47,Ghobadian 2020,Observer-based Sensor Fault-tolerant Controller Design for Nonlinear Fractional-Order Systems,,no indexado,no indexado
+49,Martinez-Fuentes 2018,Fractional-order nonlinear systems with fault tolerance,10.23919/ACC.2018.8431495,recuperado,recuperado
+51,Delavari 2021,Intelligent Fractional-Order Active Fault-Tolerant Sliding Mode Controller for a Knee Joint Orthosis,10.1007/s10846-021-01382-6,recuperado,recuperado
+54,Yu 2020a,Decentralized fractional-order backstepping fault-tolerant control of multi-UAVs against actuator faults and wind effects,10.1016/j.ast.2020.105939,recuperado,recuperado
+57,Noshirvani 2019,Fractional-order fault-tolerant pitch control design for a 2.5 MW wind turbine subject to actuator faults,10.1002/stc.2411,recuperado,recuperado
+59,Benchaita 2021,Fractional adaptive SMC fault tolerant control against actuator failures for wing rock supervision,10.1016/j.ast.2021.106745,recuperado,recuperado
+60,Tabasi 2021a,Synchronization of fractional order chaotic system of Sprott circuit using fractional active fault tolerant controller,10.1007/s40435-021-00762-y,recuperado,recuperado
+61,Tabasi 2021b,Active fault-tolerant synchronisation of fractional-order chaotic gyroscope system,10.1080/23307706.2020.1717381,recuperado,no indexado
+62,Bataghva 2018,Adaptive sliding mode synchronisation for fractional-order non-linear systems in the presence of time-varying actuator faults,10.1049/iet-cta.2017.0458,recuperado,recuperado
+63,Van Trieu 2021,Adaptive fractional-order fast terminal sliding mode with fault-tolerant control for underactuated mechanical systems,10.1016/j.autcon.2020.103533,recuperado,recuperado
+64,Liu 2019,Composite learning adaptive sliding mode control of fractional-order nonlinear systems with actuator faults,10.1016/j.jfranklin.2019.02.042,recuperado,recuperado
+65,Asghar 2018,Performance comparison of wind turbine based doubly fed induction generator system using fault tolerant fractional and integer order controllers,10.1016/j.renene.2017.01.008,recuperado,recuperado
+66,Mallavalli 2018,A Fractional Order Sliding Mode-based Fault Tolerant Tracking Approach for a Quadrotor UAV,10.1109/CCTA.2018.8511457,recuperado,recuperado
+67,Qian 2020,Integrated fault tolerant tracking control for rigid spacecraft using fractional order sliding mode technique,10.1016/j.jfranklin.2020.08.031,recuperado,recuperado
+68,Zhang 2021b,Robust H Adaptive Sliding Mode Fault Tolerant Control for T-S Fuzzy Fractional Order Systems With Mismatched Disturbances,10.1109/TCSI.2020.3039850,recuperado,recuperado
+69,Hashtarkhani 2019,Neural adaptive fault tolerant control of nonlinear fractional order systems via terminal sliding mode approach,10.1115/1.4042141,recuperado,recuperado
+70,Farid 2018,Fractional-order active fault-tolerant force-position controller design for the legged robots,10.1016/j.ymssp.2017.11.010,recuperado,recuperado
+71,Senpagam 2022,Fault tracking sliding-mode controller design for fuzzy fractional-order system subject to actuator saturation,10.1007/s40435-021-00794-4,recuperado,recuperado
+72,Zhang 2021c,Adaptive sliding mode fault tolerant control for interval Type-2 fuzzy singular fractional-order systems,10.1177/1077546320980181,recuperado,recuperado
+73,Zhang 2021d,Robust H adaptive output feedback sliding mode control for interval type-2 fuzzy fractional-order systems with actuator faults,10.1007/s11071-021-06311-8,recuperado,recuperado
+74,Yu 2020b,Fractional-Order Sliding-Mode Fault-Tolerant Neural Adaptive Control of Fixed-Wing UAV With Prescribed Tracking Performance,10.1109/IAI50351.2020.9262225,recuperado,recuperado
+75,Hu 2020a,Fractional-order adaptive fault-tolerant control for a class of general nonlinear systems,10.1007/s11071-020-05768-3,recuperado,recuperado
+76,Liu 2020,Adaptive neural network backstepping control of fractional-order nonlinear systems with actuator faults,10.1109/TNNLS.2020.2964044,recuperado,recuperado
+77,Li 2019,Fuzzy adaptive fault-tolerant control of fractional-order nonlinear systems,10.1109/TSMC.2019.2894663,recuperado,recuperado
+78,Yang 2021,Fault-Tolerant Adaptive Fuzzy Tracking Control for Nonaffine Fractional-Order Full-State-Constrained MISO Systems With Actuator Failures,10.1109/TCYB.2020.3043039,recuperado,recuperado
+79,Ma 2021,Fractional-order Control for Uncertain Teleoperated Cyber-physical System with Actuator Fault,10.1109/TMECH.2020.3039967,recuperado,recuperado
+80,Yu 2020c,Fractional-order intelligent fault-tolerant synchronization tracking control of UAV swarms,10.1360/SST-2019-0302,recuperado,no indexado
+84,Xu 2018,The Fractional Order PID Method with a Fault Tolerant Module for Road Feeling Control of Steer-by-Wire System,10.1155/2018/6386513,recuperado,recuperado
+85,Patel 2019,Comparative study between Fractional Order PIlambdaDmu and Integer Order PID Controller: A case study of coupled conical tank system with actuator faults,10.1109/SYSTOL.2019.8864772,recuperado,recuperado
+86,Gao 2021,Fractional-order proportional-integral-derivative linear active disturbance rejection control design and parameter optimization for hypersonic vehicles with actuator faults,10.26599/TST.2019.9010041,recuperado,recuperado
+87,Patel 2021,Application of metaheuristic algorithms in interval type-2 fractional order fuzzy TID controller for nonlinear level control process under actuator and system component faults,10.1108/IJICC-08-2020-0104,recuperado,recuperado
+88,Calgan 2021,Design and implementation of fault tolerant fractional order controllers for the output power of self-excited induction generator,10.1007/s00202-021-01242-4,recuperado,recuperado
+89,Hashtarkhani 2018,Adaptive actuator failure compensation for uncertain nonlinear fractional order strict feedback form systems,10.1177/0142331218778741,recuperado,recuperado
+90,Shen 2013,Robust fault-tolerant control of uncertain fractional-order systems against actuator faults,10.1049/iet-cta.2012.0822,recuperado,recuperado
+91,Li 2019b,Dynamic output feedback H control for fractional-order linear uncertain systems with actuator faults,10.1016/j.jfranklin.2019.04.004,recuperado,recuperado
+92,Joshi 2016,Fault Tolerant Control for a Fractional Order AUV System,10.4018/IJEOE.2016040101,no indexado,no indexado
+93,Wang 2021,An adaptive fault-tolerant control scheme for a class of fractional-order systems with unknown input dead-zones,10.1080/00207721.2020.1825874,recuperado,recuperado
+94,Song 2021,Observer-Based Adaptive Hybrid Fuzzy Resilient Control for Fractional-Order Nonlinear Systems With Time-Varying Delays and Actuator Failures,10.1109/TFUZZ.2019.2955051,recuperado,recuperado
+95,Sabeti 2021,Adaptive asymptotic tracking control of uncertain fractional-order nonlinear systems with unknown quantized input and control directions subject to actuator failures,10.1177/10775463211017718,recuperado,recuperado
+96,Dieng 2014,Fault-Tolerant Control of 5-Phase PMSG for Marine Current Turbine Applications based on Fractional Controller,10.3182/20140824-6-ZA-1003.01044,recuperado,no indexado
+98,Yu 2017,Adaptive fractional-order fault-tolerant tracking control for UAV based on high-gain observer,10.1115/DETC2017-67479,recuperado,recuperado
+99,Yu 2019,Distributed adaptive fractional-order fault-tolerant cooperative control of networked unmanned aerial vehicles via fuzzy neural networks,10.1049/iet-cta.2018.6262,recuperado,recuperado
+100,Yu 2020d,Composite adaptive disturbance observer-based decentralized fractional-order fault-tolerant control of networked UAVs,10.1109/TSMC.2020.3010678,recuperado,recuperado
+101,Yu 2022,Distributed Fractional-Order Intelligent Adaptive Fault-Tolerant Formation-Containment Control of Two-Layer Networked Unmanned Airships,10.1109/TCYB.2021.3052875,recuperado,recuperado
+102,Shi 2020,Adaptive fractional-order SMC controller design for unmanned quadrotor helicopter under actuator fault and disturbances,10.1109/ACCESS.2020.2998698,recuperado,recuperado
+103,Yang 2020,"Fractional-Order Finite-Time, Fault-Tolerant Control of Nonlinear Hydraulic-Turbine-Governing Systems with an Actuator Fault",10.3390/en13153812,recuperado,recuperado
+105,Hu 2020b,Fractional-Order Adaptive Fault-Tolerant Tracking Control for High Speed Trains,10.1109/CCDC49329.2020.9164588,recuperado,recuperado
+108,Ge 2020,RBFNN-Based Fractional-Order Control of High-Speed Train With Uncertain Model and Actuator Failures,10.1109/TITS.2019.2937203,recuperado,recuperado
+109,Anjum 2021,Finite time fractional-order adaptive backstepping fault tolerant control of robotic manipulator,10.1007/s12555-019-0648-6,recuperado,recuperado
+110,Li 2020,Fractional-Order Predictive Functional Control of Industrial Processes with Partial Actuator Failures,10.1155/2020/4214102,recuperado,recuperado
+111,Melendez-Vazquez 2018,Fractional fault-tolerant dynamical controller for a class of commensurate-order fractional systems,10.1080/00207721.2017.1397806,recuperado,recuperado
+114,Zhang 2018,Fault tolerant control of fractional-order singular systems against actuator faults,10.1109/CCDC.2018.8407526,recuperado,recuperado
+115,Hou 2020,Adaptive fault tolerant control for a class of uncertain fractional-order systems based on disturbance observer,10.1002/rnc.4950,recuperado,recuperado
+116,Naderolasli 2020,Approximation-based adaptive fault compensation backstepping control of fractional-order nonlinear systems,10.1002/acs.3084,recuperado,recuperado
+118,Shahvali 2021,Adaptive Fault Compensation Control for Nonlinear Uncertain Fractional-Order Systems,10.1016/j.jfranklin.2021.05.033,recuperado,recuperado
+120,Wei 2021,Adaptive fault-tolerant control for a class of fractional order non-strict feedback nonlinear systems,10.1080/00207721.2020.1852627,recuperado,recuperado
+122,Zhang 2020,"Fault Estimation and Accommodation of Fractional-Order Nonlinear, Switched, and Interconnected Systems",10.1109/TCYB.2020.2988731,recuperado,recuperado
+125,Sakthivel 2018,Fault-tolerant resilient control for fuzzy fractional order systems,10.1109/TSMC.2018.2835442,recuperado,recuperado
+126,Sweetha 2021,Finite-time synchronization of nonlinear fractional chaotic systems with stochastic actuator faults,10.1016/j.chaos.2020.110312,recuperado,recuperado
+127,Selvaraj 2018,"Synchronization of fractional-order complex dynamical network with random coupling delay, actuator faults and saturation",10.1007/s11071-018-4516-3,recuperado,recuperado
+128,Sakthivel 2020,Fault Estimations and Non-Fragile Control Design for Fractional-Order Multi-Weighted Complex Dynamical Networks,10.1109/ACCESS.2020.2975835,recuperado,recuperado
+129,Gong 2020,Robust adaptive fault-tolerant consensus control for uncertain nonlinear fractional-order multi-agent systems with directed topologies,10.1016/j.automatica.2020.109011,recuperado,recuperado
+130,Zhang 2021e,Admissible consensus of uncertain fractional-order singular multiagent systems with actuator fault,10.1177/1077546320925726,recuperado,recuperado
+131,Zhang 2020b,Fault-Tolerant Consensus of Fractional Order Singular Multi-Agent Systems With Uncertainty,10.1109/ACCESS.2020.2986032,recuperado,recuperado
+132,Dulf 2016,Fault tolerant distributed control system with robust fractional order controllers,10.1109/SMC.2016.7844615,recuperado,recuperado
+133,Sakthivel 2021,Observer-based synchronization of fractional-order Markovian jump multi-weighted complex dynamical networks subject to actuator faults,10.1016/j.jfranklin.2021.03.026,recuperado,recuperado
