@@ -1,0 +1,39 @@
+name: reproduce
+
+# On every push, a clean GitHub-hosted machine installs the pinned requirements, regenerates every result from data/
+# with python run_all.py, and compares the outputs with the committed files: tables, number files, summaries and the
+# gap map byte for byte, figures after decoding (code/compare_outputs.py).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regenerate:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.10', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install the pinned requirements
+        run: python -m pip install -r requirements.txt
+      - name: Keep the committed outputs and remove them from the working tree
+        run: |
+          mkdir -p "$RUNNER_TEMP/committed"
+          for d in results figures results_revision figures_revision; do
+            cp -r "$d" "$RUNNER_TEMP/committed/"
+            rm -r "$d"
+          done
+      - name: Regenerate every result from data/
+        run: python run_all.py
+      - name: Compare with the committed outputs
+        run: python code/compare_outputs.py "$RUNNER_TEMP/committed"
