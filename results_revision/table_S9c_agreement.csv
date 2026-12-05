@@ -1,0 +1,14 @@
+group,field,n,agree,agreement_pct,kappa,kappa_low,kappa_high,ac1,ac1_low,ac1_high
+all units,comparison type (7 classes),111,80,72.1,0.590,0.466,0.703,0.685,0.587,0.777
+all units,fair pair vs not,111,105,94.6,0.382,0.000,0.741,0.941,0.889,0.981
+all units,criterion (i),111,96,86.5,0.699,0.548,0.829,0.755,0.629,0.865
+H1 studies,comparison type (7 classes),99,70,70.7,0.532,0.404,0.661,0.673,0.571,0.776
+H1 studies,fair pair vs not,99,93,93.9,0.380,0.000,0.740,0.933,0.871,0.979
+H1 studies,criterion (i),99,84,84.8,0.679,0.527,0.824,0.714,0.576,0.850
+controls,comparison type (7 classes),12,10,83.3,0.667,0.000,1.000,0.819,0.550,1.000
+controls,fair pair vs not,12,12,100.0,1.000,1.000,1.000,1.000,1.000,1.000
+controls,criterion (i),12,12,100.0,1.000,1.000,1.000,1.000,1.000,1.000
+both (i) = 1,(ii) same fault,30,23,76.7,0.462,0.157,0.757,0.607,0.280,0.857
+both (i) = 1,(iii) equivalent tuning,30,26,86.7,0.524,0.000,0.889,0.815,0.597,0.961
+both (i) = 1,(iv) same setup,30,30,100.0,1.000,1.000,1.000,1.000,1.000,1.000
+both (i) = 1,condition,30,27,90.0,0.667,0.211,1.000,0.857,0.655,1.000

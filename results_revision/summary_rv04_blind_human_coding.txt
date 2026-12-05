@@ -1,0 +1,90 @@
+Sheet: BLIND_HUMAN_CODING.csv | coded units: 111 | incomplete rows: 0 []
+== Agreement, all units
+  comparison type (7 classes)                  n=111  agreement 72.1%  kappa 0.590 [0.466, 0.703]  AC1 0.685 [0.587, 0.777]
+  fair pair vs not                             n=111  agreement 94.6%  kappa 0.382 [0.000, 0.741]  AC1 0.941 [0.889, 0.981]
+  criterion (i)                                n=111  agreement 86.5%  kappa 0.699 [0.548, 0.829]  AC1 0.755 [0.629, 0.865]
+== Agreement, H1 studies
+  comparison type (7 classes)                  n= 99  agreement 70.7%  kappa 0.532 [0.404, 0.661]  AC1 0.673 [0.571, 0.776]
+  fair pair vs not                             n= 99  agreement 93.9%  kappa 0.380 [0.000, 0.740]  AC1 0.933 [0.871, 0.979]
+  criterion (i)                                n= 99  agreement 84.8%  kappa 0.679 [0.527, 0.824]  AC1 0.714 [0.576, 0.850]
+== Agreement, controls
+  comparison type (7 classes)                  n= 12  agreement 83.3%  kappa 0.667 [0.000, 1.000]  AC1 0.819 [0.550, 1.000]
+  fair pair vs not                             n= 12  agreement 100.0%  kappa 1.000 [1.000, 1.000]  AC1 1.000 [1.000, 1.000]
+  criterion (i)                                n= 12  agreement 100.0%  kappa 1.000 [1.000, 1.000]  AC1 1.000 [1.000, 1.000]
+== Criteria where both codings have (i) = 1: 30
+  (ii) same fault                              n= 30  agreement 76.7%  kappa 0.462 [0.157, 0.757]  AC1 0.607 [0.280, 0.857]
+  (iii) equivalent tuning                      n= 30  agreement 86.7%  kappa 0.524 [0.000, 0.889]  AC1 0.815 [0.597, 0.961]
+  (iv) same setup                              n= 30  agreement 100.0%  kappa 1.000 [1.000, 1.000]  AC1 1.000 [1.000, 1.000]
+  condition                                    n= 30  agreement 90.0%  kappa 0.667 [0.211, 1.000]  AC1 0.857 [0.655, 1.000]
+== Confusion matrix of the comparison type (rows automatic, columns human), all units
+               PAIR_FAI PAIR_PAR PAIR_UNF IO_OTHER FO_BASE  FO_VS_FO NONE     
+  PAIR_FAIR    2        3        0        1        0        2        0        
+  PAIR_PARTIAL 0        13       7        1        0        0        0        
+  PAIR_UNFAIR  0        0        5        1        0        0        0        
+  IO_OTHER     0        8        2        47       0        3        1        
+  FO_BASE      0        0        0        0        0        0        0        
+  FO_VS_FO     0        0        0        0        0        4        0        
+  NONE         0        0        0        2        0        0        9        
+== Disagreements: 31 | human stricter (lower precedence): 19 | human laxer: 12 | involving PAIR_FAIR: 6
+   FO0264 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0214 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0243 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0079 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0156 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0155 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0397 H1 auto IO_OTHER (0, 1, 0, 1) -> human FO_VS_FO (0, 0, 0, 0)
+   FO0443 H1 auto IO_OTHER (0, 0, 0, 0) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0099 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0228 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0333 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0169 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human IO_OTHER (0, 0, 0, 0)
+   FO0088 H1 auto IO_OTHER (0, 0, 0, 0) -> human NONE (0, 0, 0, 0)
+   FO0172 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human IO_OTHER (0, 0, 0, 0)
+   FO0128 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human FO_VS_FO (0, 0, 0, 0)
+   FO0030 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0209 H1 auto IO_OTHER (0, 1, 1, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0141 H1 auto IO_OTHER (0, 1, 0, 1) -> human FO_VS_FO (0, 0, 0, 0)
+   FO0359 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0015 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0113 H1 auto PAIR_PARTIAL (1, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0261 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0277 CONTROL auto NONE (0, 0, 0, 0) -> human IO_OTHER (0, 0, 0, 0)
+   FO0377 H1 auto IO_OTHER (0, 0, 0, 0) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0302 H1 auto PAIR_UNFAIR (1, 0, 0, 1) -> human IO_OTHER (0, 0, 0, 0)
+   FO0299 CONTROL auto NONE (0, 0, 0, 0) -> human IO_OTHER (0, 0, 0, 0)
+   FO0304 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_UNFAIR (1, 0, 0, 1)
+   FO0076 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0197 H1 auto PAIR_FAIR (1, 1, 1, 1) -> human FO_VS_FO (0, 0, 0, 0)
+   FO0254 H1 auto IO_OTHER (0, 1, 0, 1) -> human PAIR_PARTIAL (1, 1, 0, 1)
+   FO0448 H1 auto IO_OTHER (0, 1, 0, 0) -> human FO_VS_FO (0, 0, 0, 0)
+== H1 with human codes: 2 of 84 clusters fair (2.4%, Wilson 0.7-8.3%), exact one-sided p = 1.8e-22; fewer than 10: True
+   human fair clusters: C032 C042
+== Human reasons for (iii) = 0 in human partial pairs: {'UNDESCRIBED': 7, 'COPIED': 13, 'OTHER': 3, 'DIFF_METHOD': 1}
+== Human fair pairs whose common setup states limits or noise: 1 of 2
+== Minutes recorded: 960 over 111 units
+== Counts for the text
+   comparison type agree: 80 of 111
+   fair classification agree: 105 of 111
+   fair: automatic 8, human 2
+   disagreement auto IO_OTHER -> human PAIR_PARTIAL: 8
+   disagreement auto PAIR_PARTIAL -> human PAIR_UNFAIR: 7
+   disagreement auto IO_OTHER -> human FO_VS_FO: 3
+   disagreement auto PAIR_FAIR -> human PAIR_PARTIAL: 3
+   disagreement auto IO_OTHER -> human PAIR_UNFAIR: 2
+   disagreement auto NONE -> human IO_OTHER: 2
+   disagreement auto PAIR_FAIR -> human FO_VS_FO: 2
+   disagreement auto IO_OTHER -> human NONE: 1
+   disagreement auto PAIR_FAIR -> human IO_OTHER: 1
+   disagreement auto PAIR_PARTIAL -> human IO_OTHER: 1
+   disagreement auto PAIR_UNFAIR -> human IO_OTHER: 1
+   PAIR_FAIR -> PAIR_PARTIAL: 3, criteria that differ: {'(iii)': 3}
+   PAIR_PARTIAL -> PAIR_FAIR: 0, criteria that differ: {}
+   PAIR_PARTIAL -> PAIR_UNFAIR: 7, criteria that differ: {'(ii)': 7}
+   PAIR_UNFAIR -> PAIR_PARTIAL: 0, criteria that differ: {}
+   fair -> lower class: 6 | lower class -> fair: 0
+== Clusters, registered (automatic) against human codes
+   registered clusters with an FO-integer comparison: 86, fair 6
+   registered fair clusters under human codes: C004 PAIR_PARTIAL, C027 PAIR_PARTIAL, C029 PAIR_PARTIAL, C032 PAIR_FAIR, C042 PAIR_FAIR, C063 IO_OTHER
+   clusters leaving the denominator (no FO-integer comparison under human codes): 4 ['C033', 'C051', 'C148', 'C164']
+   clusters entering the denominator (control studies with a human comparison): 2 ['C103', 'C113']
+   human cluster types: fair 2, partial 21, unfair 12, different integer controller 49; fair or partial 23

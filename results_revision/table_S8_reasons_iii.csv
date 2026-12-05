@@ -1,0 +1,36 @@
+study,first_author,year,cluster,comparison,reason_iii,support_in_extraction_note,iv_without_limits_or_noise
+FO0015,Abdelghani M.,2017,C004,PAIR_FAIR,MET,,no
+FO0076,Ge M.,2020,C027,PAIR_FAIR,MET,,yes
+FO0079,Hu X.,2020,C029,PAIR_FAIR,MET,,no
+FO0087,Patel H.R.,2020,C032,PAIR_FAIR,MET,,yes
+FO0111,Elkhatem A.S.,2021,C042,PAIR_FAIR,MET,,yes
+FO0128,Patel H.R.,2021,C032,PAIR_FAIR,MET,,yes
+FO0172,Ge M.,2022,C063,PAIR_FAIR,MET,,yes
+FO0197,Patel H.R.,2022,C032,PAIR_FAIR,MET,,no
+FO0030,Farid Y.,2018,C009,PAIR_PARTIAL,COPIED,"same parameters reused, no retuning",no
+FO0057,Noshirvani G.,2019,C017,PAIR_PARTIAL,COPIED,gains selected by the approach of [41] and copied,no
+FO0058,Patel H.R.,2019,C018,PAIR_PARTIAL,DIFF_METHOD,different tuning methods,yes
+FO0068,Zhang X.,2019,C022,PAIR_PARTIAL,UNDESCRIBED,"IOSMC gains, tuning and limits not given",no
+FO0083,Li M.-Y.,2020,C030,PAIR_PARTIAL,DIFF_METHOD,PFC parameters taken from [16] and c by trial and error,no
+FO0113,Gao K.,2021,C043,PAIR_PARTIAL,UNDESCRIBED,LADRC tuning not described,yes
+FO0149,Van Trieu P.,2021,C054,PAIR_PARTIAL,COPIED,other parameters copied,no
+FO0155,Yu Z.,2021,C056,PAIR_PARTIAL,COPIED,the same parameter values ((iii) = 0,yes
+FO0157,Yu Z.,2021,C037,PAIR_PARTIAL,COPIED,"same faults, limits and parameter values for all schemes",no
+FO0163,Abebe H.B.,2022,C058,PAIR_PARTIAL,COPIED,gains are those of the FO design without retuning,no
+FO0169,Cuong H.M.,2022,C061,PAIR_PARTIAL,COPIED,the gains of Table 1 for every order,no
+FO0202,Qin M.,2022,C075,PAIR_PARTIAL,UNDESCRIBED,comparator gains not given,yes
+FO0207,Sha Y.,2022,C077,PAIR_PARTIAL,COPIED,gains copied from the FO design,no
+FO0221,Yu Z.,2022,C084,PAIR_PARTIAL,COPIED,"gains copied, (iii) = 0",yes
+FO0222,Yu Z.,2022,C037,PAIR_PARTIAL,COPIED,"gains copied, (iii) = 0",no
+FO0243,Li J.,2023,C037,PAIR_PARTIAL,COPIED,"the same listed gains for every order, without a tuning statement",yes
+FO0264,Yu Z.,2023,C037,PAIR_PARTIAL,COPIED,gains not retuned for each order,no
+FO0333,Beddiaf Y.,2025,C128,PAIR_PARTIAL,UNDESCRIBED,PI gains and tuning not given,yes
+FO0359,Liu S.,2025,C135,PAIR_PARTIAL,UNDESCRIBED,gains of the IO scheme and tuning not given,yes
+FO0382,Wang S.,2025,C144,PAIR_PARTIAL,UNDESCRIBED,FTSMC gains and common limits and disturbances not stated,no
+FO0444,Sayed N.,2026,C163,PAIR_PARTIAL,DIFF_METHOD,the PI is 'conventionally tuned',yes
+FO0026,Asghar M.,2018,C007,PAIR_UNFAIR,UNDESCRIBED,gains of the comparator not given,no
+FO0105,Anjum Z.,2021,C023,PAIR_UNFAIR,COPIED,parameters copied,no
+FO0130,Rezaei P.,2021,C047,PAIR_UNFAIR,MET,,yes
+FO0192,Mousavi Y.,2022,C071,PAIR_UNFAIR,UNDESCRIBED,the tuning cost for the example and the common setup not stated,no
+FO0302,Nesri M.,2024,C115,PAIR_UNFAIR,UNDESCRIBED,gains not given ((iii) = 0,no
+FO0327,Zou H.,2024,C126,PAIR_UNFAIR,COPIED,"the same listed gains for every order, without a tuning statement",yes

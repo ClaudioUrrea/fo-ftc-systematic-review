@@ -1,0 +1,14 @@
+analysis,fair,units,pct,wilson_low,wilson_high,below_10
+Registered criteria (main analysis),6,86,7.0,3.2,14.4,yes
+S17a: (iv) requires stated limits or noise in the common setup,3,86,3.5,1.2,9.8,yes
+S17b: undescribed tuning of the comparator read as equivalent,12,86,14.0,8.2,22.8,no
+S17c: S17a and S17b together,5,86,5.8,2.5,12.9,yes
+S7: partial pairs counted as fair (registered),24,86,27.9,19.5,38.2,no
+S18a: Study as unit (no clustering),8,96,8.3,4.3,15.6,yes
+S18b: Author group and plant (fault scenario ignored),5,82,6.1,2.6,13.5,yes
+S18c: Author group as unit,4,73,5.5,2.2,13.3,yes
+"S18d: Groups by at least one shared author, plant and fault scenario",6,84,7.1,3.3,14.7,yes
+"S18e: Groups by at least one shared author, group as unit",4,61,6.6,2.6,15.7,yes
+S14: worst case for the 8 unretrieved full texts (registered),9,89,10.1,5.4,18.1,yes
+"S3b: own study added, coded with the codebook",7,87,8.0,4.0,15.7,yes
+S19: design-weighted estimate for the eligible corpus,6.0,111.2,5.4,,,yes (one-sided 95% upper limit 9-10)

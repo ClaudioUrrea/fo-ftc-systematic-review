@@ -1,0 +1,56 @@
+study,first_author,year,group,flag,stability_tool,reading
+FO0024,Ahmed S.,2018,C,,INDIRECT_LYAPUNOV,error converges to zero in finite time on the FO nonsingular terminal surface
+FO0026,Asghar M.,2018,C,,FO_LYAPUNOV_ML,error converges to the equilibrium in finite time under fractional error dynamics
+FO0057,Noshirvani G.,2019,C,NOPROOF,NONE,finite-time stability of e = 0 for FO sliding dynamics; proof delegated to another paper
+FO0067,Zhang X.,2019,B,,INDIRECT_LYAPUNOV,trajectory converges into a neighborhood of the origin in finite time
+FO0068,Zhang X.,2019,A,,FO_LYAPUNOV_ML;INDIRECT_LYAPUNOV,reaching of the switching manifold proved with an integer derivative of s
+FO0069,Zhang X.,2019,C,,INDIRECT_LYAPUNOV,"finite-time stability of z1, z2 through the FO manifold terms"
+FO0070,Anjum Z.,2020,C,,INDIRECT_LYAPUNOV,tracking errors to zero in finite time with a fractional integral in the error dynamics
+FO0093,Shi X.,2020,C,,INDIRECT_LYAPUNOV,reaching dynamics written with a Riemann-Liouville derivative; errors to zero in limited time
+FO0098,Yang Y.,2020,C,,FO_LYAPUNOV_ML,"states of the FO model to the equilibrium in finite time, D^alpha V <= -c"
+FO0110,Delavari H.,2021,C,,FO_LYAPUNOV_ML;FREQ_MATIGNON,finite-time reaching of the fractional surface with a fractional Lyapunov analysis
+FO0117,Ma Z.,2021,B,,FO_LYAPUNOV_ML;INDIRECT_LYAPUNOV,sliding variable enters its boundary layer (residual set) in finite time
+FO0125,Mousavi Y.,2021,C,,INDIRECT_LYAPUNOV,finite-time convergence of the error on the fractional surface s = 0
+FO0138,Singh P.,2021,C,,INDIRECT_LYAPUNOV,sliding-phase error dynamics of fractional order converge to zero in finite time
+FO0149,Van Trieu P.,2021,C,,FO_LYAPUNOV_ML,finite-time convergence of the fractional manifold (Mittag-Leffler analysis)
+FO0157,Yu Z.,2021,C,,INDIRECT_LYAPUNOV,attitude errors finite-time convergent with D^(a-1) terms in their dynamics
+FO0163,Abebe H.B.,2022,C,,INDIRECT_LYAPUNOV,finite- and fixed-time zero set of the tracking error on the FO manifold
+FO0169,Cuong H.M.,2022,C,,FO_LYAPUNOV_ML;FREQ_MATIGNON,fractional sub-surface converges to zero with a terminal time
+FO0190,Mo W.,2022,C,,FO_LYAPUNOV_ML,finite-time synchronization of a Caputo system with a settling-time bound
+FO0206,Senpagam S.,2022,A,,LMI;INDIRECT_LYAPUNOV,reaching of the sliding surface (contains I^(1-d)) with integer derivative of V
+FO0209,Song Q.,2022,B,,FO_LYAPUNOV_ML;INDIRECT_LYAPUNOV,errors uniformly ultimately bounded in finite time
+FO0216,Xue G.,2022,C,,FO_LYAPUNOV_ML,reaching dynamics written with D^gamma; finite-time stable FO system
+FO0227,Zhou R.,2022,C,NOPROOF,INDIRECT_LYAPUNOV,"position error to zero in finite time after the fault, stated from the figures"
+FO0229,Aghazamani A.M.,2023,C,NOPROOF,INDIRECT_LYAPUNOV,finite-time convergence in the abstract; asymptotic proofs in the text
+FO0232,Alsaade F.W.,2023,C,NOPROOF,INDIRECT_LYAPUNOV,finite-time convergence of the FO resonator; proofs cover integer-order variables only
+FO0238,Delavari H.,2023,C,,FO_LYAPUNOV_ML,reaching time bounded by the fractional integral of D^alpha V <= -k|s|
+FO0243,Li J.,2023,C,,INDIRECT_LYAPUNOV,tracking errors converge in finite time on FO surfaces
+FO0245,Liang B.,2023,A,,INDIRECT_LYAPUNOV,reaching of the FO sliding plane with V = S^2/2 and integer derivative
+FO0247,Pan C.,2023,C,,FO_LYAPUNOV_ML,tracking error to zero within a fractional finite-time bound
+FO0252,Song X.,2023,B,,FO_LYAPUNOV_ML,stabilization error to an adjustable neighborhood of zero in finite time
+FO0254,Sun H.,2023,A,,INDIRECT_LYAPUNOV,finite-time reaching of the FO surface with an integer Lyapunov function
+FO0270,Aazam Manesh F.,2024,C,,INDIRECT_LYAPUNOV,reaching of the FO surface and finite-time convergence of the FO states
+FO0278,He D.,2024,C,,INDIRECT_LYAPUNOV,transformed error stabilized in finite time on the FO surface
+FO0280,Jing C.,2024,C,,OTHER,super-twisting variables to zero at t_f with an FO integral in the reaching term
+FO0288,Luo S.,2024,B,,FO_LYAPUNOV_ML,prescribed-time tracking with assignable (prespecifiable) accuracy
+FO0289,Luo S.,2024,C,,FO_LYAPUNOV_ML,tracking errors of the FO plant to zero within a given time
+FO0291,Maaruf M.,2024,C,,INDIRECT_LYAPUNOV,finite-time stability with a settling-time bound for errors on FO surfaces
+FO0296,Mousavi Y.,2024,C,,INDIRECT_LYAPUNOV,tracking error converges to zero in finite time on the FO surface
+FO0301,Nazifi M.,2024,C,,INDIRECT_LYAPUNOV,finite-time consensus of a Caputo multi-agent system with settling bounds
+FO0305,Qu Y.,2024,C,,FO_LYAPUNOV_ML;INDIRECT_LYAPUNOV,master tracking error converges in finite time on the FO sliding motion
+FO0311,Tuan L.A.,2024,C,,FO_LYAPUNOV_ML;INDIRECT_LYAPUNOV,outputs to references in finite time on FO error dynamics
+FO0314,Veisi A.,2024,A,,INDIRECT_LYAPUNOV,"finite-time sliding-mode convergence of S with V = S^2/2, integer derivative"
+FO0318,Wu H.,2024,B,,INDIRECT_LYAPUNOV,finite-time reaching of a practical neighborhood of the FO manifold
+FO0353,Li F.,2025,B,,INDIRECT_LYAPUNOV,tracking error to an arbitrarily small domain of the origin in finite time
+FO0364,Luo M.,2025,C,,INDIRECT_LYAPUNOV,pitch error to zero within finite time on the FO surface
+FO0380,Wan H.,2025,C,,INDIRECT_LYAPUNOV,fixed-time convergence of the tracking errors on the FO manifold
+FO0394,Abbasi N.,2026,B,,FO_LYAPUNOV_ML,prescribed-time funnel confines the tracking error
+FO0397,Alnajim A.M.,2026,B,,FO_LYAPUNOV_ML,containment error to a small residual neighborhood in fixed time
+FO0404,Chen F.,2026,B,,FO_LYAPUNOV_ML,prescribed-time output constraint |x1| <= 0.5 by Ts
+FO0422,Iqbal S.A.,2026,C,,FO_LYAPUNOV_ML;LMI,reaching of s = 0 in finite time with a fractional (variable-order) Lie derivative
+FO0433,Mohammed O.A.A.,2026,C,,INDIRECT_LYAPUNOV,fixed-time stability of the closed loop and error on the FO manifold
+FO0453,Wang H.,2026,A,,INDIRECT_LYAPUNOV,"sliding variable reaches zero in finite time, integer Lyapunov function"
+FO0460,Yan B.,2026,B,,INDIRECT_LYAPUNOV,predefined-time convergence into a small region around the origin
+FO0463,You X.,2026,B,,FO_LYAPUNOV_ML,tracking error enters a neighborhood of the origin in finite time
+FO0464,You X.,2026,C,,FO_LYAPUNOV_ML,finite-time tracking of the FO system with a fractional finite-time lemma
+FO0465,Zhang W.,2026,B,,INDIRECT_LYAPUNOV,sliding variable enters a compact set in finite time

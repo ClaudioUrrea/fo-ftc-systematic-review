@@ -7,7 +7,7 @@ authors:
     given-names: Claudio
     orcid: "https://orcid.org/0000-0001-7197-8928"
     affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Santiago of Chile, Las Sophoras 165, Estación Central, Santiago 9170020, Chile"
-version: 1.0.0
+version: 1.1.0
 doi: "10.6084/m9.figshare.35152912"
 repository-code: "https://github.com/ClaudioUrrea/fo-ftc-systematic-review"
 license: CC-BY-4.0

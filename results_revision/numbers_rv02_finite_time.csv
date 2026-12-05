@@ -1,0 +1,6 @@
+key,value,source
+FT_A,6,02_finite_time
+FT_B,13,02_finite_time
+FT_C,36,02_finite_time
+FT_C_noproof,4,02_finite_time
+FT_C_fo_tool,14,02_finite_time

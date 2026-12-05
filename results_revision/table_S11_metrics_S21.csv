@@ -1,0 +1,27 @@
+study,cluster,comparison,primary_metric,primary_direction,family,metric,direction,median_d,source
+FO0052,C015,IO_OTHER,RECOVERY,FO_BETTER,PEAK,overshoot,FO_BETTER,,"Table 3 (HTML): AFC/ISM-CA 0.00/0.00, 1.6/0, 4.67/3.33 % (minor, moderate, major)"
+FO0058,C018,PAIR_PARTIAL,IAE,FO_BETTER,ERROR,ISE,FO_BETTER,44.5,"Table IV: FOPID/IOPID 2.928/5.189 (abrupt), 3.091/5.649 (incipient)"
+FO0083,C030,PAIR_PARTIAL,IAE,EQUAL,ERROR,ITAE,EQUAL,2.4,"Table 2: PFC/FOPFC 51.773/52.217 ... 96.301/94.254, all |d| < 5 %"
+FO0083,C030,PAIR_PARTIAL,IAE,EQUAL,PEAK,maximum deviation Md,FO_BETTER,13.1,"Table 2: 2.443/2.098, 3.435/3.018, 3.698/3.312, 3.189/2.381, 3.739/2.981, 4.576/4.270"
+FO0087,C032,PAIR_FAIR,ITAE,FO_BETTER,RECOVERY,fault recovery time,FO_BETTER,29.4,"Tables 11-12, GA pair: 7.72/11.94, 27.93/32.43, 11.99/19.53, 33.23/43.40 s"
+FO0127,C032,IO_OTHER,IAE,FO_BETTER,RECOVERY,fault recovery time,NR,,figures only
+FO0202,C075,PAIR_PARTIAL,IAE,FO_BETTER,ERROR,ISE,FO_BETTER,45.6,"Tables 2-3 (circle): x 0.06123/0.02961, y 0.1475/0.08904"
+FO0202,C075,PAIR_PARTIAL,IAE,FO_BETTER,ERROR,ITAE,FO_BETTER,67.5,"Tables 2-3 (circle): x 3.298/1.225, y 4.036/1.13"
+FO0214,C082,IO_OTHER,ISE,EQUAL,EFFORT,MSCT,EQUAL,3.5,Table 2: traditional SMC 0.03045 against Theorem 1 0.02937
+FO0245,C092,IO_OTHER,RMSE,FO_BETTER,ERROR,MAE,NR,,Table 3 is an image in the text layer
+FO0248,C094,IO_OTHER,ISE,FO_BETTER,RECOVERY,fault recovery time,FO_WORSE,,text: the fault-recovery time of the FTID is longer than that of the PID for both faults
+FO0278,C104,IO_OTHER,RMSE,FO_BETTER,ERROR,MAE,FO_BETTER,97.9,"Table 2: SST-AMFC/MFF-PPFTC per joint, e.g. 9.86E-4/2.03E-5"
+FO0278,C104,IO_OTHER,RMSE,FO_BETTER,ERROR,MSE,FO_BETTER,99.8,"Table 2: per joint, e.g. 1.91E-6/4.12E-9"
+FO0318,C122,IO_OTHER,RMSE,FO_BETTER,PEAK,maximum error,FO_BETTER,,"Table 2 (case 1): SFTSMC/proposed xe 55.7/7.3, ye 25.3/12.5, theta_e 68.9/31.6 (x 1e-3)"
+FO0318,C122,IO_OTHER,RMSE,FO_BETTER,ERROR,MAE,FO_BETTER,,Table 2 (case 1): proposed lower in every channel
+FO0338,C130,IO_OTHER,IAE,FO_BETTER,ERROR,ITAE,FO_BETTER,47.4,extraction note: ITAE gives 47.4 %
+FO0397,C148,IO_OTHER,RMSE,FO_BETTER,ERROR,ISE,FO_BETTER,59.4,Table 4: 68.42/27.77
+FO0397,C148,IO_OTHER,RMSE,FO_BETTER,RECOVERY,settling time,FO_BETTER,62.6,Table 4: 20.91/7.82 s
+FO0433,C158,IO_OTHER,IAE,FO_BETTER,ERROR,ISE,FO_BETTER,83.6,Table 7: FASMC/LR-AFxTC 0.0823/0.0135
+FO0433,C158,IO_OTHER,IAE,FO_BETTER,RECOVERY,stabilization time (5 %),FO_BETTER,,Table 6: LR-AFxTC lowest at every load instant
+FO0433,C158,IO_OTHER,IAE,FO_BETTER,PEAK,overshoot,FO_BETTER,,Table 6: e.g. 0.3283/0.1220 at 0 s
+FO0443,C162,IO_OTHER,RECOVERY,FO_BETTER,PEAK,overshoot,NR,,Table 2 values not readable in the saved text
+FO0448,C164,IO_OTHER,RMSE,FO_WORSE,ERROR,ISE,FO_WORSE,,"Table 8: SMC/proposed X 1.04e-3/4.09e-4, Y 2.07e-3/6.52e-4, Z 1.20e-4/55.55, phi 286.5/2.97e-3, theta 0.0755/1.18, psi 1.14e-3/23.39 (median d negative)"
+FO0448,C164,IO_OTHER,RMSE,FO_WORSE,PEAK,overshoot,FO_WORSE,,Table 8: proposed larger in most channels
+FO0448,C164,IO_OTHER,RMSE,FO_WORSE,RECOVERY,settling time,FO_WORSE,,Table 8: about 200 s against 300 s (runs of different length)
+FO0460,C170,IO_OTHER,IAE,FO_BETTER,ERROR,ITAE,FO_BETTER,,extraction note: ITAE in the same direction

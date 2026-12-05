@@ -1,0 +1,1 @@
+FT_FO claims: 55; A reaching 6, B practical 13, C exact 36 (of which 4 without a finite-time proof); C with an FO Lyapunov or Mittag-Leffler tool: 14; FT_IO (integer-order variables only): 11

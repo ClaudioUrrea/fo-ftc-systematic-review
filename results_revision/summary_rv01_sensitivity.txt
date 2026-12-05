@@ -1,0 +1,33 @@
+== S20 alternative denominators of H1
+  integer pairs (fair, partial, unfair)         6/30 = 20.0% (Wilson 9.5-37.3%), exact one-sided p = 0.00072
+  pairs under the same fault (fair, partial)    6/24 = 25.0% (Wilson 12.0-44.9%), exact one-sided p = 0.011
+== S17 evidentiary standard; reasons (iii)=0 in the 21 partial-pair studies: {'COPIED': 12, 'DIFF_METHOD': 3, 'UNDESCRIBED': 6}
+  (iv)=1 in a common setup without stated limits or noise: 16 of 35 pairs (5 of 8 fair-pair studies)
+  S17a fair clusters 3 of 86: C004 C029 C032
+  S17b fair clusters 12 of 86: C004 C022 C027 C029 C032 C042 C043 C063 C075 C128 C135 C144
+  S17c fair clusters 5 of 86: C004 C022 C029 C032 C144
+== S18 dependency rules
+  S18a Study as unit (no clustering)                                  fair 8 of 96 (8.3%; 4.3-15.6); FO better 13, equal 1, FO worse 0 among fair+partial units with a direction
+  S18b Author group and plant (fault scenario ignored)                fair 5 of 82 (6.1%; 2.6-13.5); FO better 12, equal 1, FO worse 0 among fair+partial units with a direction
+  S18c Author group as unit                                           fair 4 of 73 (5.5%; 2.2-13.3); FO better 10, equal 1, FO worse 0 among fair+partial units with a direction
+  S18d Groups by at least one shared author, plant and fault scenario fair 6 of 84 (7.1%; 3.3-14.7); FO better 12, equal 1, FO worse 0 among fair+partial units with a direction
+  S18e Groups by at least one shared author, group as unit            fair 4 of 61 (6.6%; 2.6-15.7); FO better 11, equal 1, FO worse 0 among fair+partial units with a direction
+== S19 clusters from sample (d): 23 ({'IO_OTHER': 19, 'PAIR_PARTIAL': 3, 'PAIR_UNFAIR': 1}); fair from (d): 0
+  Horvitz-Thompson: 111.2 comparison clusters, 6.0 fair (5.4%)
+  frame 199, read 96, unread 103; exact hypergeometric one-sided 95% upper total = 10; Jeffreys: E=0.53, P(>=10)=0.025, upper total=9; uniform: E=1.05, P(>=10)=0.068, upper total=10
+== S3b own study coded: PAIR_FAIR, FO_BETTER; H1 with it: 7 of 87 (8.0%; 4.0-15.7), p = 4.1e-17; fewer than 10: True
+== Descriptive robustness (R1.6): unweighted | weighted [bootstrap] | exact census+sample interval | census | sample (d) | bounds with 8 unretrieved
+  Fault class F1                 131 | 188 | 69.7 | 68.6 | 62.6 | 74.6 | 61.4 | 74.9 | 68/93 | 63/95 | 66.8 | 70.9
+  Fault class F2                 101 | 188 | 53.7 | 54.2 | 47.6 | 60.5 | 46.9 | 61.0 | 49/93 | 52/95 | 51.5 | 55.6
+  Fault class F6                 110 | 188 | 58.5 | 58.5 | 51.4 | 64.8 | 51.1 | 65.1 | 55/93 | 55/95 | 56.1 | 60.2
+  Evidence E3 or E4              14 | 188 | 7.4 | 5.3 | 4.5 | 6.8 | 4.5 | 8.4 | 13/93 | 1/95 | 7.1 | 11.2
+  Operator definition stated     151 | 188 | 80.3 | 82.3 | 77.9 | 86.1 | 76.6 | 86.6 | 69/93 | 82/95 | 77.0 | 81.1
+  Approximation method stated    32 | 188 | 17.0 | 16.9 | 12.5 | 21.9 | 12.3 | 23.1 | 16/93 | 16/95 | 16.3 | 20.4
+  FO-1                           123 | 188 | 65.4 | 68.0 | 62.2 | 73.0 | 61.1 | 73.8 | 54/93 | 69/95 | 62.8 | 66.8
+  Memory handling stated         3 | 188 | 1.6 | 1.0 | 1.0 | 1.0 | 1.0 | 3.6 | 3/93 | 0/95 | 1.5 | 5.6
+  FO-4                           9 | 188 | 4.8 | 3.1 | 3.1 | 3.1 | 3.1 | 5.7 | 9/93 | 0/95 | 4.6 | 8.7
+  FO-8                           0 | 188 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 2.6 | 0/93 | 0/95 | 0.0 | 4.1
+  FI-10                          0 | 188 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 2.6 | 0/93 | 0/95 | 0.0 | 4.1
+  FO-7                           0 | 188 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 2.6 | 0/93 | 0/95 | 0.0 | 4.1
+  FI-13 (active schemes, N = 103): k = 0; exact census+sample interval 0.0-4.6
+  weights of sample (d): [1.667, 2.0, 2.059, 2.143, 2.25, 2.5]; census studies 93, sample studies 95, sum of sample weights 196.9

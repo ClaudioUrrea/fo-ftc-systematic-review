@@ -1,0 +1,5 @@
+S21: 20 studies with >= 2 named metrics; single metric under the fault after reading (FO0113, FO0192, FO0304): 3; studies with >= 1 secondary metric read: 14
+secondary readings by family and direction: {('PEAK', 'FO_BETTER'): 4, ('ERROR', 'FO_BETTER'): 10, ('ERROR', 'EQUAL'): 1, ('RECOVERY', 'FO_BETTER'): 3, ('EFFORT', 'EQUAL'): 1, ('RECOVERY', 'FO_WORSE'): 2, ('ERROR', 'FO_WORSE'): 1, ('PEAK', 'FO_WORSE'): 1}
+secondary readings agreeing with the primary direction: 21; differing: 2
+differences: [('FO0083', 'PAIR_PARTIAL', 'EQUAL', 'PEAK', 'FO_BETTER'), ('FO0248', 'IO_OTHER', 'FO_BETTER', 'RECOVERY', 'FO_WORSE')]
+fair or partial clusters changing from FO better to IO better: 0
