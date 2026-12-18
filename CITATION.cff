@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these data or code, please cite them as below."
+message: "If you use these data or code, please cite the article below (preferred-citation) and the dataset."
 title: "Data and code for: Does Fractional Order Improve Fault Tolerance? A Systematic Review of Fractional-Order Fault-Tolerant Control and Its Evidence Against Integer-Order Counterparts"
 type: dataset
 authors:
@@ -18,9 +18,26 @@ identifiers:
   - type: doi
     value: "10.17605/OSF.IO/RBF6H"
     description: "Registered review protocol v1.0 (OSF Registries)"
+  - type: doi
+    value: "10.3390/fractalfract10120900"
+    description: "Published article (Fractal and Fractional)"
 keywords:
   - fractional-order control
   - fault-tolerant control
   - systematic review
   - PRISMA
   - reproducibility
+preferred-citation:
+  type: article
+  title: "Does Fractional Order Improve Fault Tolerance? A Systematic Review of Fractional-Order Fault-Tolerant Control and Its Evidence Against Integer-Order Counterparts"
+  authors:
+    - family-names: Urrea
+      given-names: Claudio
+      orcid: "https://orcid.org/0000-0001-7197-8928"
+  journal: "Fractal and Fractional"
+  year: 2026
+  volume: 10
+  issue: "12"
+  start: "900"
+  doi: "10.3390/fractalfract10120900"
+  url: "https://www.mdpi.com/2504-3110/10/12/900"
